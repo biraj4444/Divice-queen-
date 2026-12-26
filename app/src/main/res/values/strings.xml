@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Device Queen</string>
+    <string name="wallpaper_label">Device Queen Live Stage</string>
+    <string name="wallpaper_description">Interactive 3D characters and live stickers on your home and lock screen with tilt physics.</string>
+    <string name="nav_stage">Stage</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_control">Control</string>
+    <string name="music_listener_label">Device Queen Music Sync</string>
+    <string name="overlay_channel_name">Live Character Overlay</string>
+    <string name="overlay_channel_desc">Keeps your chosen live character running smoothly on screen.</string>
+    <string name="overlay_notif_title">Device Queen is Live</string>
+    <string name="overlay_notif_stop">Stop</string>
+    <string name="ai_firebase_notice">Powered by Gemini via Firebase AI Logic. Describe any idea or analyze a photo online; offline 3D and sticker tools always work without internet.</string>
+    <string name="cd_hero_stage">Futuristic holographic football studio stage</string>
+    <string name="cd_character_preview">Live animated character preview</string>
+    <string name="cd_position_pad">Draggable phone screen position pad</string>
+    <string name="cd_launch_overlay">Launch live character overlay on screen</string>
+    <string name="cd_stop_overlay">Stop live character overlay</string>
+    <string name="cd_set_wallpaper">Apply live wallpaper to home or lock screen</string>
+    <string name="cd_pick_media">Pick image or video using Android Photo Picker</string>
+    <string name="cd_delete_character">Delete character</string>
+    <string name="cd_favorite_character">Toggle favorite character</string>
+    <string name="cd_edit_character">Edit character in Studio</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Device Queen",
+  "description": "Live 3D character and sticker engine for home screen, lock screen, and overlay with offline and AI creation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
